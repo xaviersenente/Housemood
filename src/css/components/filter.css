@@ -1,0 +1,13 @@
+.filter {
+  display: flex;
+  gap: var(--space-2xl);
+}
+.filter__link {
+  border: none;
+  color: var(--gray-400);
+  font-weight: 600;
+}
+
+.filter__link--active {
+  color: var(--dark);
+}

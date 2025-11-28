@@ -1,0 +1,39 @@
+.faq__item {
+  padding: var(--space-2xl) 0;
+}
+.faq__item:not(:last-child) {
+  border-bottom: 1px solid var(--gray-300);
+}
+.faq__summary {
+  position: relative;
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2xl);
+}
+.faq__title {
+  margin: 0;
+}
+
+.faq__summary::marker {
+  content: none;
+}
+.faq__summary::after {
+  content: "";
+  flex-shrink: 0;
+  display: block;
+  width: 21px;
+  height: 21px;
+  background: url("/assets/icons/icon-plus.svg") no-repeat center center;
+  transition: transform 0.3s ease;
+}
+
+[open] .faq__summary::after {
+  transform: rotate(45deg);
+}
+
+.faq__details {
+  color: var(--gray-500);
+}

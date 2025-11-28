@@ -1,0 +1,92 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.4;
+  letter-spacing: -0.03rem;
+  background-color: var(--gray-100);
+  color: var(--gray-500);
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  line-height: 1.1;
+  font-size: var(--text-5xl);
+  letter-spacing: -0.15rem;
+  color: var(--dark);
+}
+
+h3,
+.h3 {
+  font-size: var(--text-2xl);
+  color: var(--dark);
+  letter-spacing: -0.03rem;
+}
+
+main a {
+  color: var(--dark);
+  text-decoration: none;
+  border-bottom: 1px solid var(--gray-300);
+  transition: all 0.3s ease;
+}
+
+main a:hover {
+  border-bottom-color: var(--gray-900);
+}
+
+button,
+input,
+select,
+textarea {
+  appearance: none;
+  border: none;
+  background: none;
+  outline: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* --- CLASSES UTILITAIRES --- */
+
+/* Pour enlever l'apparence par défaut des listes */
+.u-list-unstyled {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Pour rendre invisible mais laisser accessible */
+.u-sr-only {
+  position: absolute !important;
+  inline-size: 1px; /* width logique */
+  block-size: 1px; /* height logique */
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap; /* évite le retour à la ligne */
+  border: 0;
+
+  /* Masquage moderne + fallback */
+  clip-path: inset(50%);
+  clip: rect(0 0 0 0);
+}
+
+.u-noscroll {
+  overflow: hidden;
+}
+
+.u-highlight {
+  color: var(--toniqueLight);
+}
+
+.u-grid-col-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2xl);
+}

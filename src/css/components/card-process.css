@@ -1,0 +1,17 @@
+.card-process {
+  margin: var(--space-6xl) 0;
+}
+
+.card-process__number,
+.card-process__desc {
+  margin: 0;
+  color: var(--gray-400);
+  font-weight: 600;
+}
+.card-process__img {
+  border-radius: var(--space-md);
+}
+.card-process__title {
+  margin: var(--space-lg) 0;
+  color: var(--light);
+}

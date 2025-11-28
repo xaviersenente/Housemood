@@ -1,0 +1,152 @@
+.menu {
+  visibility: hidden;
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  color: var(--light);
+  display: flex;
+  gap: var(--space-5xl);
+  flex-direction: column;
+  padding: var(--space-4xl);
+}
+.menu::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background-color: var(--gray-900);
+  transform: translateY(-100vh);
+  transition: all 0.2s ease-in-out;
+}
+
+.menu[aria-hidden="false"] {
+  visibility: visible;
+}
+.menu[aria-hidden="false"]::before {
+  transform: translateY(0);
+}
+
+.menu__list,
+.menu__social-list,
+.menu__img {
+  position: relative;
+  z-index: 3;
+}
+
+.menu__list {
+  margin-top: 6rem;
+}
+
+.menu__item {
+  margin-bottom: var(--space-lg);
+}
+
+.menu__img {
+  border-radius: var(--space-md);
+}
+
+.menu__item,
+.menu__social-item,
+.menu__img {
+  transform: translateY(-10px);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.menu[aria-hidden="false"] .menu__item,
+.menu[aria-hidden="false"] .menu__social-item,
+.menu[aria-hidden="false"] .menu__img {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.menu[aria-hidden="false"] .menu__item {
+  &:nth-child(1) {
+    transition-delay: 0.05s;
+  }
+  &:nth-child(2) {
+    transition-delay: 0.1s;
+  }
+  &:nth-child(3) {
+    transition-delay: 0.15s;
+  }
+  &:nth-child(4) {
+    transition-delay: 0.2s;
+  }
+}
+
+.menu[aria-hidden="false"] .menu__social-item {
+  &:nth-child(1) {
+    transition-delay: 0.15s;
+  }
+  &:nth-child(2) {
+    transition-delay: 0.2s;
+  }
+  &:nth-child(3) {
+    transition-delay: 0.25s;
+  }
+}
+
+.menu[aria-hidden="false"] .menu__img {
+  transition-delay: 0.25s;
+}
+
+.menu__link {
+  color: var(--light);
+  text-decoration: none;
+  font-size: var(--text-2xl);
+}
+
+.menu__social-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.menu__social-link {
+  color: var(--gray-500);
+  text-decoration: none;
+}
+
+/* Bouton pour le menu */
+
+.menu-btn {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-btn__bar {
+  background: var(--dark);
+  height: 2px;
+  width: 100%;
+  position: absolute;
+  border-radius: 2px;
+  left: 0;
+  z-index: 10;
+  transition: all 0.2s ease-in-out;
+}
+
+.menu-btn__bar--top {
+  bottom: 8px;
+}
+.menu-btn__bar--bottom {
+  top: 8px;
+}
+.menu-btn__bar--light {
+  background: var(--light);
+}
+
+.menu-btn[aria-expanded="true"] {
+  .menu-btn__bar--top {
+    transform-origin: 14px -2px;
+    transform: rotate(-135deg);
+    background: var(--light);
+  }
+  .menu-btn__bar--bottom {
+    transform-origin: 22px 4px;
+    transform: rotate(-45deg);
+    background: var(--light);
+  }
+}
