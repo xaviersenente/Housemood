@@ -5,7 +5,9 @@
   "scripts": {
     "lint:html": "npx htmlhint **/*.html",
     "lint:css": "npx stylelint \"**/*.css\"",
-    "lint": "npm run lint:html && npm run lint:css"
+    "check:structure": "node scripts/check-structure.mjs",
+    "check:css-vars": "node scripts/check-css-vars.mjs",
+    "check:project": "npm run lint:html && npm run lint:css && npm run check:structure && npm run check:css-vars"
   },
   "repository": {
     "type": "git",
