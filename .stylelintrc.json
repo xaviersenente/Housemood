@@ -1,3 +1,16 @@
 {
-  "extends": "stylelint-config-standard"
+  "extends": "stylelint-config-standard",
+  "ignoreFiles": ["src/css/vendors/**"],
+  "rules": {
+    "selector-class-pattern": "^([a-z0-9]+)(?:-[a-z0-9]+)*(?:__(?:[a-z0-9]+(?:-[a-z0-9]+)*))?(?:--(?:[a-z0-9]+(?:-[a-z0-9]+)*))?$",
+    "custom-property-pattern": null,
+    "rule-empty-line-before": null,
+    "import-notation": "url",
+    "alpha-value-notation": "number",
+    "lightness-notation": null,
+    "hue-degree-notation": null,
+    "custom-property-empty-line-before": null,
+    "no-duplicate-selectors": null,
+    "no-descending-specificity": null
+  }
 }

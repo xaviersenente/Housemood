@@ -11,30 +11,30 @@ Soyez attentifs à l'ordre d'import :
 */
 
 /* Vendors */
-@import "vendors/normalize.css";
+@import url("vendors/normalize.css");
 
 /* Utils */
-@import "utils/variables.css";
+@import url("utils/variables.css");
 
 /* Base */
-@import "base/main.css";
-@import "base/media.css";
+@import url("base/main.css");
+@import url("base/media.css");
 
 /* Layout */
-@import "layout/header.css";
-@import "layout/footer.css";
-@import "layout/section.css";
-@import "layout/wrapper.css";
-@import "layout/form.css";
+@import url("layout/header.css");
+@import url("layout/footer.css");
+@import url("layout/section.css");
+@import url("layout/wrapper.css");
+@import url("layout/form.css");
 
 /* Components */
-@import "components/menu.css";
-@import "components/hero.css";
-@import "components/button.css";
-@import "components/card.css";
-@import "components/team.css";
-@import "components/thumbnail.css";
-@import "components/carousel.css";
-@import "components/slogan.css";
-@import "components/faq.css";
-@import "components/filter.css";
+@import url("components/menu.css");
+@import url("components/hero.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/team.css");
+@import url("components/thumbnail.css");
+@import url("components/carousel.css");
+@import url("components/slogan.css");
+@import url("components/faq.css");
+@import url("components/filter.css");

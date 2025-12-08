@@ -1,5 +1,5 @@
 .slogan {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4)),
+  background-image: linear-gradient(rgb(0 0 0 / 0.1), rgb(0 0 0 / 0.4)),
     url("/assets/img/inspire.avif");
   background-repeat: no-repeat;
   background-position: center;

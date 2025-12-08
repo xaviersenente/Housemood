@@ -8,7 +8,7 @@
   padding: var(--space-6xl) var(--space-4xl);
   color: var(--light);
   background-color: var(--gray-800);
-  background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4)),
+  background-image: linear-gradient(rgb(0 0 0 / 0.1), rgb(0 0 0 / 0.4)),
     url("/assets/img/hero.avif");
   background-repeat: no-repeat;
   background-position: center;
@@ -60,9 +60,9 @@
   z-index: 1;
   background: var(--dark);
   background: linear-gradient(
-    rgba(0, 0, 0, 0),
-    rgba(0, 0, 0, 0) 40%,
-    rgba(0, 0, 0, 0.8) 100%
+    rgb(0 0 0 / 0),
+    rgb(0 0 0 / 0) 40%,
+    rgb(0 0 0 / 0.8) 100%
   );
 }
 .hero-project__img {

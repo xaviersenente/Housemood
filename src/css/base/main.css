@@ -11,7 +11,7 @@ html {
 
 /* Sélection de texte personnalisée */
 ::selection {
-  background-color: var(--toniqueLight);
+  background-color: var(--tonique-light);
 }
 
 body {
@@ -93,7 +93,6 @@ textarea {
 
   /* Masquage moderne + fallback */
   clip-path: inset(50%);
-  clip: rect(0 0 0 0);
 }
 
 .u-noscroll {
@@ -101,7 +100,7 @@ textarea {
 }
 
 .u-highlight {
-  color: var(--toniqueLight);
+  color: var(--tonique-light);
 }
 
 .u-intro {
