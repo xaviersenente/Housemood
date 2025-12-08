@@ -41,4 +41,8 @@
   --space-4xl: 2rem; /* 32px */
   --space-5xl: 2.5rem; /* 40px */
   --space-6xl: 3.25rem; /* 52px */
+
+  /* Arrondis */
+  --radius-sm: 0.125rem; /* 2px */
+  --radius-md: 0.5rem; /* 8px */
 }

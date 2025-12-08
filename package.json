@@ -1,0 +1,24 @@
+{
+  "name": "housemood",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "lint:html": "npx htmlhint **/*.html",
+    "lint": "npm run lint:html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xaviersenente/Housemood.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/xaviersenente/Housemood/issues"
+  },
+  "homepage": "https://github.com/xaviersenente/Housemood#readme",
+  "description": "",
+  "devDependencies": {
+    "htmlhint": "^1.1.4"
+  }
+}

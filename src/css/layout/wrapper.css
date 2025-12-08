@@ -8,3 +8,8 @@
 .wrapper__title {
   margin: 0;
 }
+
+.wrapper--small {
+  gap: var(--space-md);
+  padding-top: var(--space-6xl);
+}

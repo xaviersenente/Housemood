@@ -1,15 +1,17 @@
-.user {
+/* Team Member */
+
+.team-member {
   position: relative;
   color: var(--light);
 }
 
-.user__wrapper {
+.team-member__wrapper {
   position: relative;
-  border-radius: var(--space-md);
+  border-radius: var(--radius-md);
   overflow: hidden;
 }
 
-.user__wrapper::before {
+.team-member__wrapper::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -22,11 +24,11 @@
   );
 }
 
-.user__img {
+.team-member__img {
   display: block;
 }
 
-.user__infos {
+.team-member__infos {
   position: absolute;
   z-index: 2;
   left: 0;
@@ -34,31 +36,31 @@
   padding: var(--space-2xl);
 }
 
-.user__name,
-.user__job {
+.team-member__name,
+.team-member__job {
   font-size: var(--text-sm);
   margin: 0;
   text-shadow: 1px 1px 2px var(--dark), 0 0 10px var(--dark),
     0 0 4px var(--dark);
 }
-.user__name {
+.team-member__name {
   font-weight: 600;
   color: var(--light);
 }
 
-.user__job {
+.team-member__job {
   color: var(--toniqueLight);
 }
 
-.user-others {
-  border: 2px dashed var(--gray-300);
+.team-member-others {
+  border: var(--space-sm) dashed var(--gray-300);
   display: flex;
   align-items: stretch;
   justify-content: center;
   flex-direction: column;
-  border-radius: var(--space-md);
+  border-radius: var(--radius-md);
 }
-.user-others__wrapper {
+.team-member-others__wrapper {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -70,8 +72,29 @@
   font-size: var(--text-sm);
   color: var(--gray-500);
 }
-.user-others__number {
+.team-member-others__number {
   font-size: var(--text-5xl);
+  line-height: 1.4;
   color: var(--dark);
   font-weight: 600;
+}
+
+/* Team profil */
+.team-profil {
+  display: flex;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.team-profil__img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.team-profil__name,
+.team-profil__job {
+  margin: 0;
+  font-size: var(--text-sm);
 }

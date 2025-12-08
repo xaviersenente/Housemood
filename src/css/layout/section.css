@@ -19,6 +19,7 @@
 }
 
 .section__title {
+  font-size: var(--text-5xl);
 }
 
 .section__title--light,
@@ -44,4 +45,5 @@
 
 .section__chapo {
   font-size: var(--text-2xl);
+  line-height: 1.3;
 }

@@ -1,7 +1,7 @@
 .thumbnail {
   display: inline-block;
   aspect-ratio: 1;
-  width: 54px;
+  width: var(--space-6xl);
   border-radius: 50%;
   border: 3px solid var(--gray-100);
 }

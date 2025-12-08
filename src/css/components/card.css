@@ -1,0 +1,132 @@
+/* CARD PROCESS */
+
+.card-process {
+  margin: var(--space-6xl) 0;
+}
+
+.card-process__number,
+.card-process__desc {
+  margin: 0;
+  color: var(--gray-400);
+  font-weight: 600;
+}
+.card-process__title {
+  font-size: var(--text-2xl);
+}
+.card-process__desc {
+  font-size: var(--text-sm);
+}
+.card-process__img {
+  border-radius: var(--radius-md);
+}
+.card-process__title {
+  margin: var(--space-lg) 0;
+  color: var(--light);
+}
+
+/* CARD STAT */
+
+.card-stat {
+  margin-top: var(--space-5xl);
+}
+
+.card-stat > * {
+  margin: 0;
+}
+
+.card-stat__value {
+  font-size: var(--text-7xl);
+  font-weight: 600;
+  line-height: 0.9;
+  margin-bottom: var(--space-xl);
+}
+
+.card-stat__label {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+}
+
+.card-stat__sub {
+  font-size: var(--text-sm);
+  color: var(--gray-500);
+}
+
+.card-stat__thumbnails {
+  display: flex;
+  align-items: center;
+  margin-top: var(--space-xl);
+}
+.card-stat__thumbnails::after {
+  content: "";
+  height: var(--space-sm);
+  width: 100%;
+  background-color: var(--gray-200);
+}
+.card-stat__thumbnails img:not(:first-child) {
+  margin-left: -1rem;
+}
+
+/* CARD PROJECT */
+
+.card-project {
+  position: relative;
+}
+.card-project::before {
+  content: "";
+  width: var(--space-3xl);
+  height: var(--space-2xl);
+  position: absolute;
+  z-index: 1;
+  top: var(--space-2xl);
+  right: var(--space-2xl);
+  background: url("/assets/icons/logo-short.svg") no-repeat center center;
+  background-size: contain;
+  filter: invert(1);
+  opacity: 0.6;
+}
+
+.card-project__year,
+.card-project__place,
+.card-project__title {
+  margin: 0;
+}
+.card-project__title {
+  font-size: var(--text-2xl);
+}
+.card-project__img {
+  border-radius: var(--radius-md);
+  display: block;
+  margin-bottom: var(--space-xl);
+  position: relative;
+}
+
+.card-project__year {
+  font-size: var(--text-sm);
+}
+.card-project__place {
+  font-weight: 600;
+}
+.card-project__place,
+.card-project__year {
+  color: var(--gray-500);
+}
+
+/* CARD YEAR */
+
+.card-text:not(:last-child) {
+  border-bottom: 1px solid var(--gray-300);
+  margin-bottom: var(--space-4xl);
+  padding-bottom: var(--space-2xl);
+}
+
+.card-text__title {
+  font-size: var(--text-4xl);
+  line-height: 1.1;
+  font-weight: 500;
+  margin: 0;
+}
+
+.card-text__title--small {
+  font-size: var(--text-2xl);
+  line-height: 1.3;
+}

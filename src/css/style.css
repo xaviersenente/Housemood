@@ -31,10 +31,8 @@ Soyez attentifs à l'ordre d'import :
 @import "components/menu.css";
 @import "components/hero.css";
 @import "components/button.css";
-@import "components/card-stat.css";
-@import "components/card-process.css";
-@import "components/card-project.css";
-@import "components/user.css";
+@import "components/card.css";
+@import "components/team.css";
 @import "components/thumbnail.css";
 @import "components/carousel.css";
 @import "components/slogan.css";

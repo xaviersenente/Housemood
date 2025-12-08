@@ -8,7 +8,7 @@
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
   gap: var(--space-lg);
-  border-radius: var(--space-md);
+  border-radius: var(--radius-md);
 
   &::-webkit-scrollbar {
     display: none;

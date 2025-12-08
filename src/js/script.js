@@ -1,6 +1,7 @@
 // On cible les éléments à modifier
 const toggle = document.querySelector(".menu-btn");
 const nav = document.querySelector(".menu");
+const logo = document.querySelector(".header__logo");
 const page = document.body;
 
 // Vérifier si les éléments existent avant d'ajouter l'événement
@@ -11,7 +12,8 @@ if (toggle && nav) {
 
     // Mise à jour des attributs ARIA pour accessibilité
     toggle.ariaExpanded = isClosed;
-    nav.ariaHidden = isOpen;
+    nav.hidden = isOpen;
+    logo.classList.toggle("header__logo--extend", isClosed);
     page.classList.toggle("u-noscroll", isClosed);
   });
 }

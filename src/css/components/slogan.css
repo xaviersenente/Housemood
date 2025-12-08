@@ -11,10 +11,12 @@
   gap: var(--space-2xl);
 }
 .slogan__intro {
-  font-size: var(--text-xl);
+  font-size: var(--text-2xl);
   font-weight: 600;
 }
 
 .slogan__title {
+  font-size: var(--text-6xl);
+  line-height: 0.9;
   color: var(--light);
 }
