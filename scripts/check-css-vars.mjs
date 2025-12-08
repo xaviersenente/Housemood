@@ -23,7 +23,9 @@ function collectCssFiles(dir) {
 collectCssFiles(root);
 
 if (cssFiles.length === 0) {
-  console.log("ℹ️ Aucun fichier CSS trouvé dans src/css/, vérification sautée.");
+  console.log(
+    "ℹ️ Aucun fichier CSS trouvé dans src/css/, vérification sautée."
+  );
   process.exit(0);
 }
 
